@@ -1,6 +1,6 @@
 # Stash Opt-In & Re‐Capture Flow
 
-This document provides a detailed guide on implementing an opt-in flow that allows players to choose their preferred payment method (alternative payment vs. native in-app purchases). This includes how preferences are stored, synchronized, and used to route purchases, as well as strategies for recapturing players who initially declined.
+This document provides a detailed guide on implementing an opt-in flow that allows players to choose their preferred payment method (alternative payment such as Stash Pay vs. native in-app purchases). This includes how preferences are stored, synchronized, and used to route purchases, as well as strategies for recapturing players who initially declined.
 
 ---
 
