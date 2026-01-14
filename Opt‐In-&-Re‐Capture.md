@@ -921,23 +921,3 @@ public static class RecaptureRules
     }
 }
 ```
-
----
-
-## Summary
-
-The opt-in flow is a critical conversion point that determines how players pay for purchases. The key principles:
-
-1. **Store locally first** - The preference must be available instantly for purchase routing. Don't depend on network.
-
-2. **Sync to backend** - For persistence, analytics, and server-side logic, but treat as best-effort.
-
-3. **Route based on preference** - Check the stored preference before every purchase and send to the appropriate system.
-
-4. **Distinguish decline types** - Explicit "no" (chose native IAP) vs dismissal without choosing. Recapture the latter, respect the former.
-
-5. **Recapture thoughtfully** - Target the right players, at the right moments, with the right message, and respect limits.
-
-6. **Don't be annoying** - The goal is conversion, not irritation. Annoyed players churn.
-
-The opt-in is not a one-time event but an ongoing relationship with the player. Some will convert immediately, some over time, and some never. Respect their choice while optimizing for those who might change their mind.
