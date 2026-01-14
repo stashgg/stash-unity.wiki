@@ -1452,19 +1452,3 @@ Response:
   "completed_at": "2024-01-15T10:30:00Z"
 }
 ```
-
----
-
-## Summary
-
-Implementing cart checkout involves:
-
-1. **Local cart state** - Responsive in-memory cart with persistence
-2. **Clean cart API** - Add, remove, update, clear operations
-3. **Rich cart UI** - Item list, quantities, totals, animations
-4. **Backend sync at checkout** - Send cart, validate, get checkout URL
-5. **Validation handling** - Price changes, unavailable items
-6. **Native popup integration** - Reuse existing checkout card
-7. **Verification and fulfillment** - Verify on backend, grant items, clear cart
-
-The key insight is that the cart is local-first for responsiveness, but the backend is authoritative for the actual transaction. This provides the best user experience while maintaining purchase integrity.
