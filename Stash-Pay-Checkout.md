@@ -1128,14 +1128,3 @@ Ensure internet permission and register the checkout Activity:
 ```
 
 The `configChanges` attribute prevents Activity recreation on rotation - we handle layout changes ourselves.
-
----
-
-This document provides the complete technical foundation for implementing a native checkout popup. The key principles are:
-
-1. Use a singleton pattern in Unity for lifecycle management
-2. Create a separate window/Activity for the checkout UI
-3. Configure WebView with JavaScript bridge for bidirectional communication
-4. Inject SDK JavaScript at document start
-5. Handle gestures and state transitions carefully
-6. Adapt to device type, orientation, and theme
